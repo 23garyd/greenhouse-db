@@ -2,3 +2,8 @@
 .venv/
 cache/
 __pycache__/
+data/
+*.sqlite
+output/
+.DS_Store
+*.sqlite-journal
