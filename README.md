@@ -8,8 +8,9 @@ A cleaned, checked database of the Dartmouth greenhouse living collection
 - looks up IUCN Red List status for every species
 - maps where the collection's wild species come from
 
-Internal prototype. The collection data stays out of git (see `.gitignore`).
-Nothing here should be published until greenhouse staff approve.
+Built for the Eggleston Plant Science Fellowship at the Dartmouth Life Sciences
+Greenhouse. This repository holds the pipeline code only: the collection spreadsheets,
+the database, and the IUCN API key stay out of git (see `.gitignore`).
 
 ## Setup (once)
 
