@@ -14,8 +14,8 @@
     "void main(){",
     " vec2 uv=gl_FragCoord.xy/r;",
     " vec2 p=uv*vec2(r.x/r.y,1.)*1.8;",
-    " float q=fbm(p+vec2(t*.032,t*.006));",
-    " float m=fbm(p*1.4+vec2(q*1.6-t*.021,q*1.1+t*.004));",
+    " float q=fbm(p+vec2(t*.14,t*.024));",
+    " float m=fbm(p*1.4+vec2(q*1.6-t*.09,q*1.1+t*.018));",
     " float a=smoothstep(.32,.74,m)*s*(.6+.4*uv.y);",
     " gl_FragColor=vec4(vec3(a),a);",
     "}"
