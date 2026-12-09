@@ -27,14 +27,12 @@ import difflib
 import re
 import sqlite3
 from collections import defaultdict
-from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
-DB = ROOT / "greenhouse.sqlite"
-WCVP = ROOT / "data" / "external" / "wcvp"
-REVIEW = ROOT / "data" / "review"
+from paths import DB, EXTERNAL, REVIEW
+
+WCVP = EXTERNAL / "wcvp"
 
 STATUS_RANK = {"Accepted": 0, "Artificial Hybrid": 0, "Synonym": 1, "Orthographic": 2,
                "Unplaced": 3, "Local Biotype": 4, "Illegitimate": 5, "Invalid": 6, "Misapplied": 9}

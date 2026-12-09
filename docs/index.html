@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapping the Living Collection</title>
+<meta name="description" content="An interactive globe of where a living plant collection's wild species come from, with a climate study of cloud-forest orchids.">
+<meta property="og:title" content="Mapping the Living Collection">
+<meta property="og:description" content="Where a greenhouse collection's plants grow wild, on an interactive globe.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.9.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <img class="hero-img" src="img/hero.jpg" alt="" fetchpriority="high">
+  <div class="shade"></div>
+  <canvas class="mist" data-strength="0.34" aria-hidden="true"></canvas>
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="#top">Greenhouse Collection</a>
+    <ul>
+      <li><a href="#origins">Origins</a></li>
+      <li><a href="#climate">Climate</a></li>
+      <li><a href="#method">Method</a></li>
+      <li><a href="https://github.com/23garyd/greenhouse-db">GitHub</a></li>
+    </ul>
+  </nav>
+  <div class="hero-copy wrap">
+    <p class="eyebrow rise">Dartmouth Life Sciences Greenhouse</p>
+    <h1 class="rise" style="animation-delay:.08s">Mapping the living collection</h1>
+    <p class="lede rise" style="animation-delay:.16s">About 1,430 plants, from Andean orchids to titan arums, traced back to where they grow wild.</p>
+    <a class="down rise" style="animation-delay:.3s" href="#origins">
+      <span>Explore the origins map</span>
+      <svg aria-hidden="true" width="28" height="28" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M10 2v15M4 11l6 6 6-6"/></svg>
+    </a>
+  </div>
+</header>
+
+<main>
+<section id="origins" class="wrap">
+  <div class="section-head">
+    <div class="reveal">
+      <h2>Plant origin map</h2>
+      <p class="intro">Each region is shaded by how many of the collection's species are native there, from Kew's World Checklist of Vascular Plants. Drag to turn the globe, scroll to zoom, and click a region to see its plants.</p>
+    </div>
+    <p class="meta reveal" id="map-meta">Synthetic sample data</p>
+  </div>
+
+  <div class="frame steel">
+    <div class="panel">
+      <div class="map-wrap">
+        <div id="map" role="region" aria-label="Interactive globe of plant origins"></div>
+        <div class="toolbar">
+          <div class="search" id="search">
+            <label for="q" class="sr-only">Find a species</label>
+            <input id="q" type="search" list="species-list" placeholder="Find a species…" autocomplete="off">
+            <datalist id="species-list"></datalist>
+            <button type="button" id="q-clear" aria-label="Clear search"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="#111417" stroke-width="1.5"><path d="M2 2l10 10M12 2 2 12"/></svg></button>
+          </div>
+          <div class="chips" role="group" aria-label="Which plants to count">
+            <button type="button" class="chip" data-layer="all" aria-pressed="true">All species</button>
+            <button type="button" class="chip" data-layer="orchid" aria-pressed="false">Orchids</button>
+            <button type="button" class="chip" data-layer="other" aria-pressed="false">Other plants</button>
+            <button type="button" class="chip" disabled title="Red List status isn't part of the sample data">Threatened</button>
+          </div>
+        </div>
+        <div class="zoom">
+          <button type="button" id="zoom-in" aria-label="Zoom in"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="#111417" stroke-width="1.5"><path d="M8 2v12M2 8h12"/></svg></button>
+          <button type="button" id="zoom-out" aria-label="Zoom out"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="#111417" stroke-width="1.5"><path d="M2 8h12"/></svg></button>
+          <button type="button" id="zoom-reset" aria-label="Reset view"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#111417" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M2 8h12M8 2c2.5 2 2.5 10 0 12M8 2c-2.5 2-2.5 10 0 12"/></svg></button>
+        </div>
+        <div class="legend" aria-hidden="true">
+          <span id="legend-title">Species native to the region</span>
+          <div class="ramp" id="legend-ramp"></div>
+          <div class="ticks"><span id="legend-lo">1</span><span id="legend-hi">12+</span></div>
+        </div>
+        <p class="hint">Drag to rotate · Scroll to zoom · Click a region</p>
+      </div>
+      <aside class="aside" id="aside" aria-live="polite"></aside>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div><b class="num">1,434</b><p>plant records, two spreadsheets merged</p></div>
+    <div><b class="num">159</b><p>outdated names updated to Kew's checklist</p></div>
+    <div><b class="num">45</b><p>misspellings caught, each with a fix</p></div>
+    <div><b class="num">80</b><p>records flagged for a person</p></div>
+    <span class="gusset l"></span><span class="gusset r"></span>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true">
+  <img src="img/corridor.jpg" alt="" loading="lazy" style="object-position: 50% 60%">
+  <canvas class="mist" data-strength="0.28"></canvas>
+</div>
+
+<section id="climate" class="climate wrap">
+  <div class="col">
+    <h2 class="smaller reveal">How exposed are the collection's cloud-forest orchids to warming?</h2>
+    <p class="intro reveal">A side study on the genus <i>Dracula</i>, using every clean wild record on GBIF and five climate models for 2041–2070. Pick a scenario, then click a locality on the map.</p>
+    <div class="toggle" role="group" aria-label="Emissions scenario">
+      <button type="button" data-scen="ssp126" aria-pressed="false">Low emissions · SSP1-2.6</button>
+      <button type="button" data-scen="ssp585" aria-pressed="true">High emissions · SSP5-8.5</button>
+    </div>
+    <div class="gstats">
+      <div><b class="hot num" id="g-warm">+2.8 °C</b><p>warmest month at known sites</p></div>
+      <div><b class="hot num" id="g-limit">5% → 18%</b><p id="g-limit-note">sites past the genus heat limit</p></div>
+      <div><b class="num">12 of 151</b><p>species with enough records to assess</p></div>
+    </div>
+    <label class="picker">Species
+      <select id="d-species"></select>
+    </label>
+    <div class="card" id="d-card" aria-live="polite"></div>
+    <a href="https://github.com/23garyd/greenhouse-db/tree/main/climate">Read the climate analysis →</a>
+  </div>
+  <div class="globe-col">
+    <div class="ring steel"><div><div id="dmap" role="region" aria-label="Map of Dracula localities and projected warming"></div></div></div>
+    <div class="wlegend" aria-hidden="true">
+      <span>Warmest month, change by 2041–2070</span>
+      <div class="ramp"><span style="background:#F6E7C8"></span><span style="background:#F2CF94"></span><span style="background:#EDB062"></span><span style="background:#E08A3C"></span><span style="background:#C9652A"></span><span style="background:#9E4721"></span></div>
+      <span>+1.5 to +3.5 °C</span>
+    </div>
+    <p class="meta">Localities rounded to 0.1° (about 11 km) so the map doesn't pinpoint rare orchids.</p>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true" style="margin-top:0">
+  <img src="img/mist-room.jpg" alt="" loading="lazy" style="object-position: 50% 45%">
+  <canvas class="mist" data-strength="0.28"></canvas>
+</div>
+
+<section id="method" class="method wrap">
+  <h2 class="smaller reveal">One command rebuilds everything from the spreadsheets.</h2>
+  <ol class="steps reveal">
+    <li><b>Clean</b><p>Names, rooms and origins parsed from free text. Anything uncertain is flagged, never guessed.</p></li>
+    <li><b>Build</b><p>A SQLite database, rebuilt from scratch on every run.</p></li>
+    <li><b>Check names</b><p>Matched to Kew's checklist: outdated names, typos, native ranges.</p></li>
+    <li><b>Red List</b><p>IUCN conservation status for every species.</p></li>
+    <li><b>Map</b><p>The globe at the top of this page.</p></li>
+  </ol>
+  <div class="cta">
+    <a class="btn dark" href="https://github.com/23garyd/greenhouse-db">View the code on GitHub</a>
+    <a class="btn light" href="https://github.com/23garyd/greenhouse-db/tree/main/climate">Read the climate analysis</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Built by <a href="https://github.com/23garyd">Gary Ding</a> for the Eggleston Plant Science Fellowship. Work in progress.<br>The map shows synthetic sample data; the collection's records stay private.</p>
+    <p>Kew WCVP · TDWG WGSRPD · IUCN Red List · GBIF · CHELSA v2.1</p>
+  </div>
+</footer>
+
+<noscript><p class="wrap">The maps on this page need JavaScript.</p></noscript>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.9.0/dist/maplibre-gl.js"></script>
+<script src="mist.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

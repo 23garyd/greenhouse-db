@@ -10,14 +10,12 @@ logged in an existing database, it stops rather than deleting them
 """
 import sqlite3
 import sys
-from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
-DB = ROOT / "greenhouse.sqlite"
-CLEAN = ROOT / "data" / "interim" / "accessions_clean.csv"
-SCHEMA = ROOT / "schema.sql"
+from paths import DB, INTERIM, SCHEMA
+
+CLEAN = INTERIM / "accessions_clean.csv"
 
 
 def none_if_nan(v):

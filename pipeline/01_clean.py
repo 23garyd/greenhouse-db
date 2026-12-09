@@ -9,14 +9,10 @@ Nothing here guesses silently. When a value can't be parsed with confidence,
 the raw text is kept and the record is flagged for review.
 """
 import re
-from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw"
-INTERIM = ROOT / "data" / "interim"
-REVIEW = ROOT / "data" / "review"
+from paths import RAW, INTERIM, REVIEW
 
 # ---------------------------------------------------------------------------
 # Small text helpers

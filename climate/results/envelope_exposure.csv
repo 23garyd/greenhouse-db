@@ -1,0 +1,25 @@
+species,scenario,median,low,high,localities
+Dracula chimaera,ssp126,0.083,0.083,0.167,12
+Dracula chimaera,ssp585,0.417,0.083,0.5,12
+Dracula dodsonii,ssp126,0.2,0.2,0.2,5
+Dracula dodsonii,ssp585,0.4,0.2,0.8,5
+Dracula erythrochaete,ssp126,0.083,0.083,0.167,12
+Dracula erythrochaete,ssp585,0.25,0.083,0.583,12
+Dracula gigas,ssp126,0.4,0.2,0.6,5
+Dracula gigas,ssp585,0.6,0.6,0.8,5
+Dracula gorgona,ssp126,0.2,0.2,0.2,5
+Dracula gorgona,ssp585,0.2,0.2,0.6,5
+Dracula houtteana,ssp126,0.8,0.8,1.0,5
+Dracula houtteana,ssp585,1.0,1.0,1.0,5
+Dracula iricolor,ssp126,0.25,0.2,0.25,20
+Dracula iricolor,ssp585,0.35,0.25,0.4,20
+Dracula lotax,ssp126,0.6,0.4,0.8,5
+Dracula lotax,ssp585,0.8,0.8,0.8,5
+Dracula polyphemus,ssp126,0.286,0.143,0.286,7
+Dracula polyphemus,ssp585,0.286,0.286,0.429,7
+Dracula pusilla,ssp126,0.5,0.375,0.75,16
+Dracula pusilla,ssp585,0.688,0.5,0.875,16
+Dracula sodiroi,ssp126,0.2,0.133,0.267,15
+Dracula sodiroi,ssp585,0.4,0.333,0.8,15
+Dracula vespertilio,ssp126,0.222,0.222,0.222,9
+Dracula vespertilio,ssp585,0.222,0.222,0.333,9

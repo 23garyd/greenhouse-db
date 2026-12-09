@@ -1,0 +1,18 @@
+record_id,sheet,excel_row,accession_number,genus,raw_name,raw_extra,location_raw,origin_raw,review_reasons
+O0006,Orchid_DB,7,13-110,Dracula,vampira?,,101,Ecuador,identification marked uncertain ('vampira?')
+O0007,Orchid_DB,8,13-111,Dracula,sp.,,101,Andes,no species or hybrid name
+O0013,Orchid_DB,14,14-122,Paphiopedilum,fairrieanum,(Lindl.) Stein,102?,"India, Bhutan",location marked uncertain ('102?')
+O0019,Orchid_DB,20,15-133,Phalaenopsis,schilleriana,Rchb.f.,103 / hall,Philippines,accession number 15-133 used more than once
+O0020,Orchid_DB,21,15-133,Phalaenopsis,stuartiana,Rchb.f.,103,Philippines,accession number 15-133 used more than once
+O0028,Orchid_DB,29,17-152,Cattleya,intermedia,Graham,104,Rolfe,origin field holds an author name ('Rolfe')
+O0038,Orchid_DB,39,19-171,Vanda,coerulea,Griff. ex Lindl.,west wall,Assam,unrecognized location ('west wall')
+O0043,Orchid_DB,44,20-182,Zygopetalum,maculatum,(Kunth) Garay,,Brazil,no location recorded
+O0047,Orchid_DB,48,21-192,Miltoniopsis,,,102,,no species or hybrid name
+O0049,Orchid_DB,50,,Pleione,formosana,Hayata,102,Taiwan,missing accession number
+G0055,Greenhouse_DB,6,,Scindapsus,aureus,,105,Donated 2019 by J. Smith,"origin field contains numbers, may be acquisition info ('Donated 2019 by J. Smith')"
+G0057,Greenhouse_DB,8,,Philodendron,hybrid,,105,Hybrid,hybrid with no cultivar or parent names ('hybrid')
+G0058,Greenhouse_DB,9,,Sansevieria,trifasciata,Laurentii,106,West Africa,"cultivar not in quotes ('Laurentii'): cultivar, clone name or variety?"
+G0065,Greenhouse_DB,16,,Mammillaria,elongata,cristata,106,Mexico,"cultivar not in quotes ('cristata'): cultivar, clone name or variety?"
+G0066,Greenhouse_DB,17,,Opuntia,sp.,,106,Americas,no species name
+G0077,Greenhouse_DB,28,,Nepenthes,rajah,,108?,Borneo,location marked uncertain ('108?')
+G0100,Greenhouse_DB,51,,Aegagropila,linnaei,,desk by sink,Japan,unrecognized location ('desk by sink')

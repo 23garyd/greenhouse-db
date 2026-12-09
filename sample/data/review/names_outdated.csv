@@ -1,0 +1,16 @@
+name_as_recorded,family_listed,matched_name,wcvp_status,match_type,match_score,accepted_name,accepted_family,n_plants,locations,record_ids
+Ascocentrum ampullaceum,Orchidaceae,Ascocentrum ampullaceum,Synonym,exact,,Vanda ampullacea,Orchidaceae,1,103,O0025
+Echinocactus grusonii,Cactaceae,Echinocactus grusonii,Synonym,exact,,Kroenleinia grusonii,Cactaceae,1,106,G0064
+Encyclia cochleata,Orchidaceae,Encyclia cochleata,Synonym,exact,,Prosthechea cochleata,Orchidaceae,1,HALL,O0022
+Haworthia attenuata,Asphodelaceae,Haworthia attenuata,Synonym,exact,,Haworthiopsis attenuata,Asphodelaceae,1,106,G0062
+Neofinetia falcata,Orchidaceae,Neofinetia falcata,Synonym,exact,,Vanda falcata,Orchidaceae,1,103,O0024
+Oncidium flexuosum,Orchidaceae,Oncidium flexuosum,Synonym,exact,,Gomesa flexuosa,Orchidaceae,1,103,O0021
+Phalaenopsis equestris var. alba,Orchidaceae,Phalaenopsis equestris var. alba,Synonym,exact,,Phalaenopsis equestris,Orchidaceae,1,103,O0017
+Rhoeo spathacea,Commelinaceae,Rhoeo spathacea,Synonym,exact,,Tradescantia spathacea,Commelinaceae,1,107,G0067
+Saintpaulia ionantha,Gesneriaceae,Saintpaulia ionantha,Synonym,exact,,Streptocarpus ionanthus,Gesneriaceae,1,110,G0092
+Sanseveria cylindrica,Asparagaceae,Sansevieria cylindrica,Synonym,fuzzy,0.952,Dracaena angolensis,Asparagaceae,1,106,G0059
+Sansevieria trifasciata,Asparagaceae,Sansevieria trifasciata,Synonym,exact,,Dracaena trifasciata,Asparagaceae,1,106,G0058
+Scindapsus aureus,Araceae,Scindapsus aureus,Synonym,exact,,Epipremnum aureum,Araceae,1,105,G0055
+Sophronitis coccinea,Orchidaceae,Sophronitis coccinea,Synonym,exact,,Cattleya coccinea,Orchidaceae,1,103,O0023
+Zebrina pendula,Commelinaceae,Zebrina pendula,Synonym,exact,,Tradescantia zebrina var. zebrina,Commelinaceae,1,107,G0068
+Zygocactus truncatus,Cactaceae,Zygocactus truncatus,Synonym,exact,,Schlumbergera truncata,Cactaceae,1,106,G0063

@@ -1,0 +1,6 @@
+name_as_recorded,family_listed,matched_name,wcvp_status,match_type,match_score,accepted_name,accepted_family,n_plants,locations,record_ids
+Citrus × aurantifolia,Rutaceae,Citrus × aurantiifolia,Accepted,fuzzy,0.96,Citrus × aurantiifolia,Rutaceae,1,109,G0090
+Masdevallia veitchianna,Orchidaceae,Masdevallia veitchiana,Accepted,fuzzy,0.952,Masdevallia veitchiana,Orchidaceae,1,101,O0008
+Paphiopedilum rothschildanum,Orchidaceae,Paphiopedilum rothschildianum,Accepted,fuzzy,0.966,Paphiopedilum rothschildianum,Orchidaceae,1,102,O0011
+Phalaenopsis amablis,Orchidaceae,Phalaenopsis amabilis,Accepted,fuzzy,0.933,Phalaenopsis amabilis,Orchidaceae,1,103,O0016
+Sanseveria cylindrica,Asparagaceae,Sansevieria cylindrica,Synonym,fuzzy,0.952,Dracaena angolensis,Asparagaceae,1,106,G0059

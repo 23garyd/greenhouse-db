@@ -1,9 +1,22 @@
+# Secrets and local environments
 .env
 .venv/
-cache/
 __pycache__/
-data/
-*.sqlite
-output/
+.pytest_cache/
 .DS_Store
+
+# Real collection data and everything built from it: never in git
+/data/
+/output/
+*.sqlite
 *.sqlite-journal
+cache/
+
+# Sample run: intermediate files only (sample spreadsheets, review lists and map are kept)
+sample/data/interim/
+
+# Climate analysis: downloads and intermediate files (results and figures are kept)
+climate/data/
+
+# Sample map is published from docs/ instead
+sample/output/

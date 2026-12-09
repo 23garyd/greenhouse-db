@@ -1,0 +1,7 @@
+step,records_left,species_left
+downloaded (wild records with coordinates),716,101
+has a species name,676,101
+coordinates not blurred (uncertainty <= 5 km),364,74
+"coordinates precise (stated uncertainty, or >= 2 decimals)",312,65
+inside the species' WCVP native range (spatial join),288,61
+thinned: one per species per ~1 km cell,215,61

@@ -23,14 +23,13 @@ import sqlite3
 import sys
 import time
 from datetime import datetime, timezone
-from pathlib import Path
 
 import requests
 from dotenv import load_dotenv
 
-ROOT = Path(__file__).resolve().parent.parent
-DB = ROOT / "greenhouse.sqlite"
-CACHE = ROOT / "data" / "external" / "iucn_cache.json"
+from paths import ROOT, DB, EXTERNAL
+
+CACHE = EXTERNAL / "iucn_cache.json"
 BASE = "https://api.iucnredlist.org/api/v4"
 PAUSE = 0.5  # seconds between requests
 
