@@ -1,5 +1,6 @@
 // Drifting mist over a photo, like the greenhouse misting system.
-// Each <canvas class="mist" data-strength="0.3"> gets a small WebGL shader of layered noise.
+// Each <canvas class="mist" data-strength="0.3" data-speed="1"> gets a small WebGL shader of layered noise.
+// data-strength sets how dense the mist is; data-speed scales how fast it drifts (1 = default).
 // Renders at half resolution, pauses when off screen, and stays still for reduced-motion users.
 (function () {
   "use strict";
@@ -47,6 +48,7 @@
     gl.uniform1f(gl.getUniformLocation(prog, "s"), parseFloat(canvas.dataset.strength || "0.3"));
 
     const offset = Math.random() * 200;
+    const speed = parseFloat(canvas.dataset.speed || "1");
     let visible = false, raf = 0;
 
     function size() {
@@ -61,7 +63,7 @@
     }
     function frame(ms) {
       size();
-      gl.uniform1f(uT, offset + (still ? 0 : ms / 1000));
+      gl.uniform1f(uT, offset + (still ? 0 : (ms / 1000) * speed));
       gl.drawArrays(gl.TRIANGLES, 0, 3);
       if (visible && !still) raf = requestAnimationFrame(frame);
     }

@@ -17,7 +17,7 @@
 <header class="hero" id="top">
   <img class="hero-img" src="img/hero.jpg" alt="" fetchpriority="high">
   <div class="shade"></div>
-  <canvas class="mist" data-strength="0.55" aria-hidden="true"></canvas>
+  <canvas class="mist" data-strength="0.55" data-speed="0.3" aria-hidden="true"></canvas>
   <nav class="nav wrap" aria-label="Main">
     <ul>
       <li><a href="#origins">Origins</a></li>
@@ -91,7 +91,7 @@
 
 <div class="band" aria-hidden="true">
   <img src="img/corridor.jpg" alt="" loading="lazy" style="object-position: 50% 60%">
-  <canvas class="mist" data-strength="0.55"></canvas>
+  <canvas class="mist" data-strength="0.55" data-speed="0.4"></canvas>
 </div>
 
 <section id="climate" class="climate wrap">
@@ -126,11 +126,11 @@
 
 <div class="band" aria-hidden="true" style="margin-top:0">
   <img src="img/mist-room.jpg" alt="" loading="lazy" style="object-position: 50% 45%">
-  <canvas class="mist" data-strength="0.55"></canvas>
+  <canvas class="mist" data-strength="0.55" data-speed="0.4"></canvas>
 </div>
 
 <section id="method" class="method wrap">
-  <h2 class="smaller reveal">One command rebuilds everything from the spreadsheets.</h2>
+  <h2 class="smaller reveal">Methods</h2>
   <ol class="steps reveal">
     <li><b>Clean</b><p>Names, rooms and origins parsed from free text. Anything uncertain is flagged, never guessed.</p></li>
     <li><b>Build</b><p>A SQLite database, rebuilt from scratch on every run.</p></li>
